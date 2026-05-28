@@ -1,4 +1,4 @@
-.PHONY: style check-style start install develop test load-test
+.PHONY: style check-style start install develop test load-test streamlit
 style:
 	# apply opinionated styles
 	@black api
@@ -26,3 +26,6 @@ test:
 
 load-test:
 	@locust -f tests/load/locustfiles/api.py
+
+streamlit:
+	@streamlit run streamlit_app.py
